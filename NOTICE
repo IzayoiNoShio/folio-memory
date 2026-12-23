@@ -1,0 +1,30 @@
+Required Notice: Folio Memory (忆笺) — 十六夜
+
+Project contributions offered by the licensor are covered by the accompanying
+PolyForm Noncommercial License 1.0.0. Retain this Required Notice and provide
+the license or its official URL with copies. The display credit does not
+assert sole ownership. The license restricts commercial use and contains
+specific organizational exceptions. It does not expressly bar every resale
+of an unchanged copy.
+
+Historical basis: 鱼的记忆 by Yuuyuko-uu
+https://github.com/Yuuyuko-uu/dsh-fish-memory
+
+The project emerged from plugin customization. This distribution selects
+the separately developed, AI-assisted local Python core and fictional
+fixtures. Earlier files of unresolved origin and plugin implementations
+are excluded. The historical license texts are reproduced unchanged:
+- docs/upstream-notices/fish-v1.4.6-MIT.txt
+  Copyright (c) 2026 Yuuyuko
+  https://github.com/Yuuyuko-uu/dsh-fish-memory/blob/da92990ebfc533557b08093ababe9a9635dba1aa/LICENSE
+- docs/upstream-notices/fish-main-1.2.txt
+  https://github.com/Yuuyuko-uu/dsh-fish-memory/blob/04e8389f11ec605d63752f7193ca92f8297a2a1e/LICENSE
+
+Each notice applies to its corresponding upstream material. No rights in
+that material are narrowed by this project's terms. No alternative license
+for the project is implied. Keep the MIT notice with any covered copies or
+substantial portions. Later upstream material has separate obligations.
+
+Operator-supplied runtimes are not redistributed.
+CPython: https://docs.python.org/3/license.html
+SQLite: https://www.sqlite.org/copyright.html

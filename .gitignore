@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.pem
+*.key
+*.sqlite*
+*.db*
+*.log
+*.zip
+.DS_Store
+/folio-sample/
+/private/
+/backups/
+checkpoint.json
