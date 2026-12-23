@@ -1,10 +1,22 @@
 # 忆笺 · Folio Memory
 
-**v0.1.0 实验预览 · 项目作者与维护者 十六夜 · [English](README.md)**
+**v0.2.0 实验预览 · 项目作者与维护者 十六夜 · [English](README.md)**
 
 本项目早期派生自 [鱼的记忆](https://github.com/Yuuyuko-uu/dsh-fish-memory)，原作者 **Yuuyuko-uu**。后来将存储、增量导入、引文核对、检索与授权拆开重构，形成可独立运行的 Python 核心。包内未附原插件、真实档案或宿主账号。
 
 **源码公开，限非商业用途。** 项目有权授权的贡献采用 [PolyForm Noncommercial 1.0.0](LICENSE)，不属于 OSI 开源。该许可也限制一般商业使用，列有机构例外，不能保证阻止所有形式的原样转卖。上游原有权利不受新增限制，详见 [NOTICE](NOTICE)。本版建议只用虚构数据试验。
+
+## 可选的心迹归档
+
+不装归档模块，核心仍能独立运行。只运行归档模块也不需要核心。默认关闭。以下命令在临时目录里演示虚构记录的归档、跳过、追加、导出与恢复。
+
+```sh
+python -I -B -X utf8 extras/archive/archive.py demo
+```
+
+[安装、暂停、恢复和移除](extras/archive/README.md) · [变更记录](CHANGELOG.md)
+
+归档由可信调用端按需触发。没有安装后台服务、定时任务或 DSH 插件。归档内容不会自动变成拾页里的事实。
 
 ## 三步体验
 

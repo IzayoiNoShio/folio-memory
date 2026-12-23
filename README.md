@@ -1,10 +1,25 @@
 # Folio Memory · 忆笺
 
-**v0.1.0 preview · [中文](README.zh-CN.md) · Maintainer 十六夜**
+**v0.2.0 preview · [中文](README.zh-CN.md) · Maintainer 十六夜**
 
 This project grew out of a customization of [鱼的记忆](https://github.com/Yuuyuko-uu/dsh-fish-memory) by **Yuuyuko-uu**. The standalone Python core reworks storage, import, source tracking, retrieval and permission checks into separate local components. No upstream plugin or user archive is included.
 
 **Noncommercial, source available.** [PolyForm Noncommercial 1.0.0](LICENSE) covers the project's licensable contributions. This is not an OSI open-source release. See [NOTICE](NOTICE) for required attribution and independent upstream terms. This is experimental software for use with fictional data.
+
+## Optional local archive
+
+The core works without the archive. The archive also runs without the core.
+Nothing starts on installation. Run this temporary fictional demo from the project root.
+
+```sh
+python -I -B -X utf8 extras/archive/archive.py demo
+```
+
+[Archive guide and limitations](extras/archive/README.md) · [Changes](CHANGELOG.md)
+
+A trusted caller may invoke one scan at a time. There is no DSH connector,
+scheduler, background service, automatic backup or automatic fact approval.
+Only the standalone core and the synthetic approval example use the core API.
 
 ## Try it offline
 
